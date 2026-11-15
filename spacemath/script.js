@@ -9,7 +9,7 @@ if (nav) {
     joinLink = document.createElement('a');
     joinLink.setAttribute('data-collabora-link', '');
     joinLink.href = isEnglish ? 'join.html' : 'collabora.html';
-    joinLink.textContent = isEnglish ? 'Join us' : 'Collabora';
+    joinLink.textContent = isEnglish ? 'Join us' : 'Aderisci';
 
     const languageSwitch = nav.querySelector('.language-switch');
     const umiLink = nav.querySelector('.umi-link');
